@@ -1,0 +1,28 @@
+/* Highlight class */
+.highlight {
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Active button (Buy Now) */
+.active-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+
+/* Basic button styling */
+button {
+    margin: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
